@@ -1,0 +1,11 @@
+torch>=2.0
+torchvision>=0.15
+numpy>=1.24
+scipy>=1.10
+scikit-image>=0.21
+opencv-python>=4.8
+PyYAML>=6.0
+cma>=3.3            # CMA-ES search (Section 4.6)
+optuna>=3.4         # TPE arm of the Table 7 comparison
+thop>=0.1           # GFLOPs for Table 4
+tqdm>=4.65
